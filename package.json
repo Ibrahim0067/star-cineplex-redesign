@@ -1,0 +1,2 @@
+{ "name": "star-cineplex-concept", "private": true, "type": "module",
+  "dependencies": { "@netlify/blobs": "^10.0.0", "@netlify/functions": "^4.0.0" } }
